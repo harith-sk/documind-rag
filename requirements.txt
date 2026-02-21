@@ -1,0 +1,20 @@
+streamlit==1.31.0
+
+# Core LangChain
+langchain==0.1.16
+langchain-chroma==0.1.1
+langchain-huggingface==0.0.3
+langchain-text-splitters==0.0.1
+
+# Vector DB
+chromadb==0.4.24
+
+# Embeddings + Reranking
+sentence-transformers==2.6.1
+torch>=2.0.0
+
+# PDF Loader
+pypdf==4.2.0
+
+# API Calls
+requests==2.31.0

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Virtual environment
+venv/
+.env/
+
+# Vector DB
+vector_store/
+chroma.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+temp.pdf
+*.log
